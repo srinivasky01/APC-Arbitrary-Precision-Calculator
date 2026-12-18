@@ -1,0 +1,5 @@
+*.exe
+*.o
+.vscode/
+
+//This prevent executable files and VS Cose settings from being uploaded.//
